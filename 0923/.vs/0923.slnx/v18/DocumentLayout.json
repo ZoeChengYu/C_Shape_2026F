@@ -1,0 +1,144 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ChengYu\\Desktop\\C#\\0923\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{43D85D00-3F66-444D-A181-A6FCAC125E16}|4\\4.csproj|c:\\users\\chengyu\\desktop\\c#\\0923\\4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43D85D00-3F66-444D-A181-A6FCAC125E16}|4\\4.csproj|solutionrelative:4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43D85D00-3F66-444D-A181-A6FCAC125E16}|4\\4.csproj|c:\\users\\chengyu\\desktop\\c#\\0923\\4\\guessab.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43D85D00-3F66-444D-A181-A6FCAC125E16}|4\\4.csproj|solutionrelative:4\\guessab.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43D85D00-3F66-444D-A181-A6FCAC125E16}|4\\4.csproj|c:\\users\\chengyu\\desktop\\c#\\0923\\4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43D85D00-3F66-444D-A181-A6FCAC125E16}|4\\4.csproj|solutionrelative:4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43D85D00-3F66-444D-A181-A6FCAC125E16}|4\\4.csproj|c:\\users\\chengyu\\desktop\\c#\\0923\\4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{43D85D00-3F66-444D-A181-A6FCAC125E16}|4\\4.csproj|solutionrelative:4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43D85D00-3F66-444D-A181-A6FCAC125E16}|4\\4.csproj|c:\\users\\chengyu\\desktop\\c#\\0923\\4\\computerguessab.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43D85D00-3F66-444D-A181-A6FCAC125E16}|4\\4.csproj|solutionrelative:4\\computerguessab.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ChengYu\\Desktop\\C#\\0923\\4\\Program.cs",
+              "RelativeDocumentMoniker": "4\\Program.cs",
+              "ToolTip": "C:\\Users\\ChengYu\\Desktop\\C#\\0923\\4\\Program.cs",
+              "RelativeToolTip": "4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-28T08:05:55.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GuessAB.cs",
+              "DocumentMoniker": "C:\\Users\\ChengYu\\Desktop\\C#\\0923\\4\\GuessAB.cs",
+              "RelativeDocumentMoniker": "4\\GuessAB.cs",
+              "ToolTip": "C:\\Users\\ChengYu\\Desktop\\C#\\0923\\4\\GuessAB.cs",
+              "RelativeToolTip": "4\\GuessAB.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAA5wHYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-28T08:05:56.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\ChengYu\\Desktop\\C#\\0923\\4\\Form1.cs",
+              "RelativeDocumentMoniker": "4\\Form1.cs",
+              "ToolTip": "C:\\Users\\ChengYu\\Desktop\\C#\\0923\\4\\Form1.cs",
+              "RelativeToolTip": "4\\Form1.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAgwKoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-28T08:05:33.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [\u8A2D\u8A08]",
+              "DocumentMoniker": "C:\\Users\\ChengYu\\Desktop\\C#\\0923\\4\\Form1.cs",
+              "RelativeDocumentMoniker": "4\\Form1.cs",
+              "ToolTip": "C:\\Users\\ChengYu\\Desktop\\C#\\0923\\4\\Form1.cs [\u8A2D\u8A08]",
+              "RelativeToolTip": "4\\Form1.cs [\u8A2D\u8A08]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-28T08:05:23.855Z",
+              "EditorCaption": " [\u8A2D\u8A08]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ComputerGuessAB.cs",
+              "DocumentMoniker": "C:\\Users\\ChengYu\\Desktop\\C#\\0923\\4\\ComputerGuessAB.cs",
+              "RelativeDocumentMoniker": "4\\ComputerGuessAB.cs",
+              "ToolTip": "C:\\Users\\ChengYu\\Desktop\\C#\\0923\\4\\ComputerGuessAB.cs",
+              "RelativeToolTip": "4\\ComputerGuessAB.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAcwFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-28T08:04:57.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{320fd13f-632f-4b16-9527-a1adfe555f6c}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

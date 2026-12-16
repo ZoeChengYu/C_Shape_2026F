@@ -1,0 +1,55 @@
+3''s
+MineSweeper, 4- and 8- neighbor Show!
+Mine Map
+consolas
+------------------
+panel1
+Microsoft JhengHei UI
+lblRC
+r,c :
+Consolas
+button1
+Click At
+tbRC
+4-neighbor
+btnShowNeighbors
+Show Neighbors
+btnShow
+Show
+label1
+pictureBox1
+Form1
+show()
+---+
+AboutMineMapGUI.Properties.Resources
+closed
+flag
+mine
+mine_red
+pressed
+type1
+type2
+type3
+type4
+type5
+type6
+type7
+type8
+VS_VERSION_INFO
+VarFileInfo
+Translation
+StringFileInfo
+000004b0
+CompanyName
+AboutMineMapGUI
+FileDescription
+FileVersion
+1.0.0.0
+InternalName
+AboutMineMapGUI.dll
+LegalCopyright
+OriginalFilename
+ProductName
+ProductVersion
+1.0.0
+Assembly Version

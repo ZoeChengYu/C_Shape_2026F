@@ -1,0 +1,14 @@
+C:\Users\ChengYu\Desktop\C#\0916\1\bin\Debug\net10.0\main.exe
+C:\Users\ChengYu\Desktop\C#\0916\1\bin\Debug\net10.0\main.deps.json
+C:\Users\ChengYu\Desktop\C#\0916\1\bin\Debug\net10.0\main.runtimeconfig.json
+C:\Users\ChengYu\Desktop\C#\0916\1\bin\Debug\net10.0\main.dll
+C:\Users\ChengYu\Desktop\C#\0916\1\bin\Debug\net10.0\main.pdb
+C:\Users\ChengYu\Desktop\C#\0916\1\obj\Debug\net10.0\main.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ChengYu\Desktop\C#\0916\1\obj\Debug\net10.0\main.AssemblyInfoInputs.cache
+C:\Users\ChengYu\Desktop\C#\0916\1\obj\Debug\net10.0\main.AssemblyInfo.cs
+C:\Users\ChengYu\Desktop\C#\0916\1\obj\Debug\net10.0\main.csproj.CoreCompileInputs.cache
+C:\Users\ChengYu\Desktop\C#\0916\1\obj\Debug\net10.0\main.dll
+C:\Users\ChengYu\Desktop\C#\0916\1\obj\Debug\net10.0\refint\main.dll
+C:\Users\ChengYu\Desktop\C#\0916\1\obj\Debug\net10.0\main.pdb
+C:\Users\ChengYu\Desktop\C#\0916\1\obj\Debug\net10.0\main.genruntimeconfig.cache
+C:\Users\ChengYu\Desktop\C#\0916\1\obj\Debug\net10.0\ref\main.dll

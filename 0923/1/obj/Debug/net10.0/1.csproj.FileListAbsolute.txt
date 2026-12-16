@@ -1,0 +1,14 @@
+C:\Users\ChengYu\Desktop\C#\0923\1\obj\Debug\net10.0\1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ChengYu\Desktop\C#\0923\1\obj\Debug\net10.0\1.AssemblyInfoInputs.cache
+C:\Users\ChengYu\Desktop\C#\0923\1\obj\Debug\net10.0\1.AssemblyInfo.cs
+C:\Users\ChengYu\Desktop\C#\0923\1\obj\Debug\net10.0\1.csproj.CoreCompileInputs.cache
+C:\Users\ChengYu\Desktop\C#\0923\1\bin\Debug\net10.0\AboutBingo.exe
+C:\Users\ChengYu\Desktop\C#\0923\1\bin\Debug\net10.0\AboutBingo.deps.json
+C:\Users\ChengYu\Desktop\C#\0923\1\bin\Debug\net10.0\AboutBingo.runtimeconfig.json
+C:\Users\ChengYu\Desktop\C#\0923\1\bin\Debug\net10.0\AboutBingo.dll
+C:\Users\ChengYu\Desktop\C#\0923\1\bin\Debug\net10.0\AboutBingo.pdb
+C:\Users\ChengYu\Desktop\C#\0923\1\obj\Debug\net10.0\AboutBingo.dll
+C:\Users\ChengYu\Desktop\C#\0923\1\obj\Debug\net10.0\refint\AboutBingo.dll
+C:\Users\ChengYu\Desktop\C#\0923\1\obj\Debug\net10.0\AboutBingo.pdb
+C:\Users\ChengYu\Desktop\C#\0923\1\obj\Debug\net10.0\1.genruntimeconfig.cache
+C:\Users\ChengYu\Desktop\C#\0923\1\obj\Debug\net10.0\ref\AboutBingo.dll

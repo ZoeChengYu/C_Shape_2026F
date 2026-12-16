@@ -1,0 +1,52 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ChengYu\\Desktop\\C#\\OTOP\\Mock-113590051\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B0BC0AC0-CF95-4EC0-8BE5-95D8D1569ACE}|113590051-2\\113590051-2.csproj|c:\\users\\chengyu\\desktop\\c#\\otop\\mock-113590051\\113590051-2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B0BC0AC0-CF95-4EC0-8BE5-95D8D1569ACE}|113590051-2\\113590051-2.csproj|solutionrelative:113590051-2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA7BD1FF-7CE8-4EEE-A109-672B3149CCC0}|113590051-1\\113590051-1.csproj|c:\\users\\chengyu\\desktop\\c#\\otop\\mock-113590051\\113590051-1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA7BD1FF-7CE8-4EEE-A109-672B3149CCC0}|113590051-1\\113590051-1.csproj|solutionrelative:113590051-1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [\u8A2D\u8A08]",
+              "DocumentMoniker": "C:\\Users\\ChengYu\\Desktop\\C#\\OTOP\\Mock-113590051\\113590051-2\\Form1.cs",
+              "RelativeDocumentMoniker": "113590051-2\\Form1.cs",
+              "ToolTip": "C:\\Users\\ChengYu\\Desktop\\C#\\OTOP\\Mock-113590051\\113590051-2\\Form1.cs [\u8A2D\u8A08]",
+              "RelativeToolTip": "113590051-2\\Form1.cs [\u8A2D\u8A08]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-15T05:41:12.457Z",
+              "EditorCaption": " [\u8A2D\u8A08]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [\u8A2D\u8A08]",
+              "DocumentMoniker": "C:\\Users\\ChengYu\\Desktop\\C#\\OTOP\\Mock-113590051\\113590051-1\\Form1.cs",
+              "RelativeDocumentMoniker": "113590051-1\\Form1.cs",
+              "ToolTip": "C:\\Users\\ChengYu\\Desktop\\C#\\OTOP\\Mock-113590051\\113590051-1\\Form1.cs [\u8A2D\u8A08]",
+              "RelativeToolTip": "113590051-1\\Form1.cs [\u8A2D\u8A08]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-15T05:39:29.883Z",
+              "EditorCaption": " [\u8A2D\u8A08]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

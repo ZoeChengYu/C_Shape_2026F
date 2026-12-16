@@ -1,0 +1,15 @@
+C:\Users\ChengYu\Desktop\C#\Mock-113590051\113590051-2\bin\Debug\net8.0-windows\photo\poker.png
+C:\Users\ChengYu\Desktop\C#\Mock-113590051\113590051-2\bin\Debug\net8.0-windows\PokerClubs.exe
+C:\Users\ChengYu\Desktop\C#\Mock-113590051\113590051-2\bin\Debug\net8.0-windows\PokerClubs.deps.json
+C:\Users\ChengYu\Desktop\C#\Mock-113590051\113590051-2\bin\Debug\net8.0-windows\PokerClubs.runtimeconfig.json
+C:\Users\ChengYu\Desktop\C#\Mock-113590051\113590051-2\bin\Debug\net8.0-windows\PokerClubs.dll
+C:\Users\ChengYu\Desktop\C#\Mock-113590051\113590051-2\bin\Debug\net8.0-windows\PokerClubs.pdb
+C:\Users\ChengYu\Desktop\C#\Mock-113590051\113590051-2\obj\Debug\net8.0-windows\PokerClubs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ChengYu\Desktop\C#\Mock-113590051\113590051-2\obj\Debug\net8.0-windows\PokerClubs.AssemblyInfoInputs.cache
+C:\Users\ChengYu\Desktop\C#\Mock-113590051\113590051-2\obj\Debug\net8.0-windows\PokerClubs.AssemblyInfo.cs
+C:\Users\ChengYu\Desktop\C#\Mock-113590051\113590051-2\obj\Debug\net8.0-windows\PokerClubs.csproj.CoreCompileInputs.cache
+C:\Users\ChengYu\Desktop\C#\Mock-113590051\113590051-2\obj\Debug\net8.0-windows\PokerClubs.dll
+C:\Users\ChengYu\Desktop\C#\Mock-113590051\113590051-2\obj\Debug\net8.0-windows\refint\PokerClubs.dll
+C:\Users\ChengYu\Desktop\C#\Mock-113590051\113590051-2\obj\Debug\net8.0-windows\PokerClubs.pdb
+C:\Users\ChengYu\Desktop\C#\Mock-113590051\113590051-2\obj\Debug\net8.0-windows\PokerClubs.genruntimeconfig.cache
+C:\Users\ChengYu\Desktop\C#\Mock-113590051\113590051-2\obj\Debug\net8.0-windows\ref\PokerClubs.dll

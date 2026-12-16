@@ -1,0 +1,17 @@
+c:\Users\ChengYu\Desktop\C#\0917\1\bin\Debug\net8.0-windows\main.exe
+c:\Users\ChengYu\Desktop\C#\0917\1\bin\Debug\net8.0-windows\main.deps.json
+c:\Users\ChengYu\Desktop\C#\0917\1\bin\Debug\net8.0-windows\main.runtimeconfig.json
+c:\Users\ChengYu\Desktop\C#\0917\1\bin\Debug\net8.0-windows\main.dll
+c:\Users\ChengYu\Desktop\C#\0917\1\bin\Debug\net8.0-windows\main.pdb
+c:\Users\ChengYu\Desktop\C#\0917\1\obj\Debug\net8.0-windows\main.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\ChengYu\Desktop\C#\0917\1\obj\Debug\net8.0-windows\main.AssemblyInfoInputs.cache
+c:\Users\ChengYu\Desktop\C#\0917\1\obj\Debug\net8.0-windows\main.AssemblyInfo.cs
+c:\Users\ChengYu\Desktop\C#\0917\1\obj\Debug\net8.0-windows\main.csproj.CoreCompileInputs.cache
+c:\Users\ChengYu\Desktop\C#\0917\1\obj\Debug\net8.0-windows\main.dll
+c:\Users\ChengYu\Desktop\C#\0917\1\obj\Debug\net8.0-windows\refint\main.dll
+c:\Users\ChengYu\Desktop\C#\0917\1\obj\Debug\net8.0-windows\main.pdb
+c:\Users\ChengYu\Desktop\C#\0917\1\obj\Debug\net8.0-windows\main.genruntimeconfig.cache
+c:\Users\ChengYu\Desktop\C#\0917\1\obj\Debug\net8.0-windows\ref\main.dll
+C:\Users\ChengYu\Desktop\C#\0917\1\obj\Debug\net8.0-windows\GuessNumberGame.Form1.resources
+C:\Users\ChengYu\Desktop\C#\0917\1\obj\Debug\net8.0-windows\main.csproj.GenerateResource.cache
+C:\Users\ChengYu\Desktop\C#\0917\1\obj\Debug\net8.0-windows\main.csproj.Up2Date

@@ -1,0 +1,219 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ChengYu\\Desktop\\C#\\1007\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7F02705B-034F-5310-0230-D99B306750EC}|3\\3.csproj|c:\\users\\chengyu\\desktop\\c#\\1007\\3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F02705B-034F-5310-0230-D99B306750EC}|3\\3.csproj|solutionrelative:3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F02705B-034F-5310-0230-D99B306750EC}|3\\3.csproj|c:\\users\\chengyu\\desktop\\c#\\1007\\3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7F02705B-034F-5310-0230-D99B306750EC}|3\\3.csproj|solutionrelative:3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F02705B-034F-5310-0230-D99B306750EC}|3\\3.csproj|c:\\users\\chengyu\\desktop\\c#\\1007\\3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F02705B-034F-5310-0230-D99B306750EC}|3\\3.csproj|solutionrelative:3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF0CCEC1-7977-BAA8-B3F3-3960A04D6B91}|2\\2.csproj|c:\\users\\chengyu\\desktop\\c#\\1007\\2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF0CCEC1-7977-BAA8-B3F3-3960A04D6B91}|2\\2.csproj|solutionrelative:2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF0CCEC1-7977-BAA8-B3F3-3960A04D6B91}|2\\2.csproj|c:\\users\\chengyu\\desktop\\c#\\1007\\2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF0CCEC1-7977-BAA8-B3F3-3960A04D6B91}|2\\2.csproj|solutionrelative:2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF0CCEC1-7977-BAA8-B3F3-3960A04D6B91}|2\\2.csproj|c:\\users\\chengyu\\desktop\\c#\\1007\\2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EF0CCEC1-7977-BAA8-B3F3-3960A04D6B91}|2\\2.csproj|solutionrelative:2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABD6DD83-4C32-000D-5776-34398106A11C}|1\\1.csproj|c:\\users\\chengyu\\desktop\\c#\\1007\\1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABD6DD83-4C32-000D-5776-34398106A11C}|1\\1.csproj|solutionrelative:1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABD6DD83-4C32-000D-5776-34398106A11C}|1\\1.csproj|c:\\users\\chengyu\\desktop\\c#\\1007\\1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{ABD6DD83-4C32-000D-5776-34398106A11C}|1\\1.csproj|solutionrelative:1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92BD8C6C-76D5-409D-8049-5BDC18821429}|1\\1.csproj|C:\\Users\\ChengYu\\Desktop\\C#\\1007\\1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{92BD8C6C-76D5-409D-8049-5BDC18821429}|1\\1.csproj|solutionrelative:1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C9F4B-EF32-4B29-957D-1EE2F3860C72}|2\\2.csproj|C:\\Users\\ChengYu\\Desktop\\C#\\1007\\2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{533C9F4B-EF32-4B29-957D-1EE2F3860C72}|2\\2.csproj|solutionrelative:2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{320fd13f-632f-4b16-9527-a1adfe555f6c}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\ChengYu\\Desktop\\C#\\1007\\3\\Form1.cs",
+              "RelativeDocumentMoniker": "3\\Form1.cs",
+              "ToolTip": "C:\\Users\\ChengYu\\Desktop\\C#\\1007\\3\\Form1.cs",
+              "RelativeToolTip": "3\\Form1.cs",
+              "ViewState": "AgIAAO8AAAAAAAAAAAAYwPYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T04:55:40.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ChengYu\\Desktop\\C#\\1007\\3\\Program.cs",
+              "RelativeDocumentMoniker": "3\\Program.cs",
+              "ToolTip": "C:\\Users\\ChengYu\\Desktop\\C#\\1007\\3\\Program.cs",
+              "RelativeToolTip": "3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T04:55:28.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [\u8A2D\u8A08]",
+              "DocumentMoniker": "C:\\Users\\ChengYu\\Desktop\\C#\\1007\\3\\Form1.cs",
+              "RelativeDocumentMoniker": "3\\Form1.cs",
+              "ToolTip": "C:\\Users\\ChengYu\\Desktop\\C#\\1007\\3\\Form1.cs [\u8A2D\u8A08]",
+              "RelativeToolTip": "3\\Form1.cs [\u8A2D\u8A08]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T04:55:21.604Z",
+              "EditorCaption": " [\u8A2D\u8A08]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ChengYu\\Desktop\\C#\\1007\\2\\Program.cs",
+              "RelativeDocumentMoniker": "2\\Program.cs",
+              "ToolTip": "C:\\Users\\ChengYu\\Desktop\\C#\\1007\\2\\Program.cs",
+              "RelativeToolTip": "2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T04:55:06.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\ChengYu\\Desktop\\C#\\1007\\1\\Form1.cs",
+              "RelativeDocumentMoniker": "1\\Form1.cs",
+              "ToolTip": "C:\\Users\\ChengYu\\Desktop\\C#\\1007\\1\\Form1.cs",
+              "RelativeToolTip": "1\\Form1.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAUwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T04:49:29.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs [\u8A2D\u8A08]",
+              "DocumentMoniker": "C:\\Users\\ChengYu\\Desktop\\C#\\1007\\1\\Form1.cs",
+              "RelativeDocumentMoniker": "1\\Form1.cs",
+              "ToolTip": "C:\\Users\\ChengYu\\Desktop\\C#\\1007\\1\\Form1.cs [\u8A2D\u8A08]",
+              "RelativeToolTip": "1\\Form1.cs [\u8A2D\u8A08]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T03:56:36.362Z",
+              "EditorCaption": " [\u8A2D\u8A08]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\ChengYu\\Desktop\\C#\\1007\\2\\Form1.cs",
+              "RelativeDocumentMoniker": "2\\Form1.cs",
+              "ToolTip": "C:\\Users\\ChengYu\\Desktop\\C#\\1007\\2\\Form1.cs",
+              "RelativeToolTip": "2\\Form1.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAgwK0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T04:22:02.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs [\u8A2D\u8A08]",
+              "DocumentMoniker": "C:\\Users\\ChengYu\\Desktop\\C#\\1007\\2\\Form1.cs",
+              "RelativeDocumentMoniker": "2\\Form1.cs",
+              "ToolTip": "C:\\Users\\ChengYu\\Desktop\\C#\\1007\\2\\Form1.cs [\u8A2D\u8A08]",
+              "RelativeToolTip": "2\\Form1.cs [\u8A2D\u8A08]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T04:21:38.131Z",
+              "EditorCaption": " [\u8A2D\u8A08]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form1.cs [\u8A2D\u8A08]",
+              "DocumentMoniker": "C:\\Users\\ChengYu\\Desktop\\C#\\1007\\2\\Form1.cs",
+              "RelativeDocumentMoniker": "2\\Form1.cs",
+              "ToolTip": "C:\\Users\\ChengYu\\Desktop\\C#\\1007\\2\\Form1.cs [\u8A2D\u8A08]",
+              "RelativeToolTip": "2\\Form1.cs [\u8A2D\u8A08]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-04T19:40:57.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.cs [\u8A2D\u8A08]",
+              "DocumentMoniker": "C:\\Users\\ChengYu\\Desktop\\C#\\1007\\1\\Form1.cs",
+              "RelativeDocumentMoniker": "1\\Form1.cs",
+              "ToolTip": "C:\\Users\\ChengYu\\Desktop\\C#\\1007\\1\\Form1.cs [\u8A2D\u8A08]",
+              "RelativeToolTip": "1\\Form1.cs [\u8A2D\u8A08]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-04T19:40:36.132Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

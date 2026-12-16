@@ -1,0 +1,17 @@
+C:\Users\ChengYu\Desktop\C#\0923\3\bin\Debug\net10.0-windows\3.exe
+C:\Users\ChengYu\Desktop\C#\0923\3\bin\Debug\net10.0-windows\3.deps.json
+C:\Users\ChengYu\Desktop\C#\0923\3\bin\Debug\net10.0-windows\3.runtimeconfig.json
+C:\Users\ChengYu\Desktop\C#\0923\3\bin\Debug\net10.0-windows\3.dll
+C:\Users\ChengYu\Desktop\C#\0923\3\bin\Debug\net10.0-windows\3.pdb
+C:\Users\ChengYu\Desktop\C#\0923\3\obj\Debug\net10.0-windows\_3.Form1.resources
+C:\Users\ChengYu\Desktop\C#\0923\3\obj\Debug\net10.0-windows\3.csproj.GenerateResource.cache
+C:\Users\ChengYu\Desktop\C#\0923\3\obj\Debug\net10.0-windows\3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ChengYu\Desktop\C#\0923\3\obj\Debug\net10.0-windows\3.AssemblyInfoInputs.cache
+C:\Users\ChengYu\Desktop\C#\0923\3\obj\Debug\net10.0-windows\3.AssemblyInfo.cs
+C:\Users\ChengYu\Desktop\C#\0923\3\obj\Debug\net10.0-windows\3.csproj.CoreCompileInputs.cache
+C:\Users\ChengYu\Desktop\C#\0923\3\obj\Debug\net10.0-windows\3.dll
+C:\Users\ChengYu\Desktop\C#\0923\3\obj\Debug\net10.0-windows\refint\3.dll
+C:\Users\ChengYu\Desktop\C#\0923\3\obj\Debug\net10.0-windows\3.pdb
+C:\Users\ChengYu\Desktop\C#\0923\3\obj\Debug\net10.0-windows\3.genruntimeconfig.cache
+C:\Users\ChengYu\Desktop\C#\0923\3\obj\Debug\net10.0-windows\ref\3.dll
+C:\Users\ChengYu\Desktop\C#\0923\3\obj\Debug\net10.0-windows\3.csproj.Up2Date
